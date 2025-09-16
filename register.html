@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register — Indian Football Registry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <img src="assets/logo.png" alt="IFR Logo" class="logo">
+        <h1>Indian Football Registry</h1>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="register.html" class="active">Register</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="players.html">Players</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="page-title">Register</h2>
+    <form id="regForm" class="reg-form" novalidate>
+      <div class="form-row">
+        <label>First Name
+          <input type="text" id="firstName" name="firstName" required minlength="2">
+        </label>
+        <label>Last Name
+          <input type="text" id="lastName" name="lastName" required minlength="2">
+        </label>
+      </div>
+
+      <div class="form-row">
+        <fieldset>
+          <legend>Gender</legend>
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+        </fieldset>
+        <label>Age
+          <input type="number" id="age" name="age" min="10" max="60" required>
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>Email
+          <input type="email" id="email" name="email" required>
+        </label>
+        <label>Country
+          <select id="country" name="country">
+            <option>INDIA</option>
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>State
+          <input type="text" id="state" name="state">
+        </label>
+        <label>City
+          <input type="text" id="city" name="city">
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>Country Code
+          <input type="text" id="ccode" name="ccode" value="+91" required pattern="^\+?\d{1,4}$">
+        </label>
+        <label>Mobile Number
+          <input type="tel" id="mobile" name="mobile" pattern="^[6-9]\d{9}$" required placeholder="10-digit mobile">
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>Password
+          <input type="password" id="password" name="password" minlength="6" required>
+        </label>
+        <label>Confirm Password
+          <input type="password" id="confirmPassword" name="confirmPassword" minlength="6" required>
+        </label>
+      </div>
+
+      <div class="captcha-row">
+        <img src="assets/captcha_placeholder.png" alt="captcha" class="captcha-img">
+        <input type="text" id="captcha" name="captcha" placeholder="Enter captcha" required>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Register</button>
+        <button type="reset" class="btn btn-outline">Reset</button>
+      </div>
+      <p id="formMsg" class="form-msg" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Indian Football Registry</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
